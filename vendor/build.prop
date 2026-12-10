@@ -210,7 +210,7 @@ ro.boot.dynamic_partitions=true
 ro.product.first_api_level=31
 ro.board.api_level=202604
 ro.board.api_frozen=true
-ro.vendor.build.security_patch=2026-09-05
+ro.vendor.build.security_patch=2026-11-05
 ro.product.board=atoll
 ro.board.platform=atoll
 ro.hwui.use_vulkan=
@@ -244,6 +244,7 @@ ro.recovery.usb.adb.pid=D001
 ro.recovery.usb.fastboot.pid=4EE0
 # Removed by post_process_props.py because overridden by ro.zygote=zygote64_32
 #ro.zygote?=zygote32
+apexd.config.use_fiemap=false
 ####################################
 # from variable PRODUCT_DEFAULT_PROPERTY_OVERRIDES
 ####################################
