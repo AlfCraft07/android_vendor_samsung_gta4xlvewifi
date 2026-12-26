@@ -163,6 +163,7 @@ vendor.gralloc.disable_ubwc=0
 ro.hardware.gatekeeper=mdfpp
 # Keystore
 ro.hardware.keystore=mdfpp
+ro.security.keystore.keytype=gak,
 # Media
 # debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
@@ -210,7 +211,7 @@ ro.boot.dynamic_partitions=true
 ro.product.first_api_level=31
 ro.board.api_level=202604
 ro.board.api_frozen=true
-ro.vendor.build.security_patch=2026-11-05
+ro.vendor.build.security_patch=2026-12-05
 ro.product.board=atoll
 ro.board.platform=atoll
 ro.hwui.use_vulkan=
